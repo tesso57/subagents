@@ -1,7 +1,7 @@
 -------------------------- MODULE SubagentCoordinator -------------------------
 EXTENDS Naturals, FiniteSets
 
-\* Coordinator in extensions/src/coordinator.ts. Steps describe the state after
+\* DelegationSession in subagents/delegation/domain/session.ts. Steps describe the state after
 \* synchronous updates. The runner is abstracted to a return or rejection after
 \* its own cleanup. "stop_delayed" represents "stopping" with a recorded
 \* delay. Time is abstracted to a timer callback; even a delayed runner can

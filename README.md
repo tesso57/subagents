@@ -158,6 +158,8 @@ npm test
 npm run check:package
 ```
 
+Module tests live beside the implementation under `subagents/`. Extension-wide and package tests live under `integration/`.
+
 Tests use the Pi SDK and mock models. They do not cover live providers or every OS and extension combination. Extensions specified with CLI `-e` or `--extension` are loaded in the child. SDK-host extensions added dynamically without tools, and other dynamically registered parent state, may not be inherited. On macOS, killing the parent with `SIGKILL` can leave a child's running bash command alive.
 
 Pi's `-e builtin:llama.cpp` cannot currently be loaded in a child. Startup is rejected before creating the child.
